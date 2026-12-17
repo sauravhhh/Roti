@@ -53,6 +53,77 @@ button:disabled{opacity:.45}
 @keyframes steam{from{transform:translateY(8px);opacity:0}50%{opacity:.9}to{transform:translateY(-34px);opacity:0}}
 .shake{animation:shake .35s}@keyframes shake{25%{transform:translateX(-7px)}75%{transform:translateX(7px)}}
 .flipAnim{animation:flip .55s}@keyframes flip{50%{transform:translateY(-90px) rotateX(180deg) scale(1.05)}}
+
+/* realistic-v2 */
+#board{background:
+ radial-gradient(circle at 50% 46%,rgba(255,248,230,.5),transparent 42%),
+ repeating-radial-gradient(circle at 50% 50%,rgba(120,72,28,.16) 0 2px,transparent 2px 13px),
+ repeating-conic-gradient(from 12deg at 50% 50%,rgba(146,92,40,.10) 0 3deg,transparent 3deg 9deg),
+ radial-gradient(circle,#eec27f,#cf9a55 62%,#a96f35 88%,#8a5526);
+ box-shadow:0 20px 34px rgba(90,45,0,.38),inset 0 0 0 7px rgba(255,255,255,.14),inset 0 -18px 30px rgba(90,45,0,.28),inset 0 14px 24px rgba(255,240,205,.35)}
+#board:before{content:"";position:absolute;inset:7%;border-radius:50%;pointer-events:none;opacity:.85;
+ background:
+  radial-gradient(circle at 28% 34%,rgba(255,255,255,.75) 0 3px,transparent 9px),
+  radial-gradient(circle at 72% 62%,rgba(255,255,255,.65) 0 4px,transparent 12px),
+  radial-gradient(circle at 58% 24%,rgba(255,255,255,.55) 0 2px,transparent 8px),
+  radial-gradient(circle at 38% 76%,rgba(255,255,255,.6) 0 3px,transparent 10px),
+  radial-gradient(rgba(255,255,255,.28) .8px,transparent 1.4px);
+ background-size:auto,auto,auto,auto,23px 19px;filter:blur(.4px)}
+#board.tawa{background:
+ radial-gradient(rgba(255,255,255,.13) 1px,transparent 1.7px),
+ radial-gradient(circle at 42% 38%,#6a6a6a,#343434 52%,#171717 82%,#050505);
+ background-size:13px 11px,auto;
+ box-shadow:0 20px 36px rgba(0,0,0,.5),0 0 42px rgba(255,110,20,.28),inset 0 0 0 7px rgba(255,255,255,.07),inset 0 -20px 34px rgba(0,0,0,.75),inset 0 12px 26px rgba(255,255,255,.10)}
+#board.tawa:before{inset:4%;opacity:.5;filter:none;background:
+ radial-gradient(circle at 50% 50%,transparent 52%,rgba(255,120,25,.20) 72%,transparent 82%),
+ radial-gradient(rgba(255,190,110,.35) 1px,transparent 1.8px);background-size:auto,19px 17px}
+#board.tawa:after{content:"";position:absolute;right:-52px;top:50%;width:66px;height:17px;transform:translateY(-50%) rotate(8deg);border-radius:9px;background:linear-gradient(#4a4a4a,#141414);box-shadow:0 8px 14px rgba(0,0,0,.4),inset 0 2px 3px rgba(255,255,255,.25);z-index:-1}
+#dough{z-index:2;overflow:hidden;isolation:isolate;background:
+ radial-gradient(circle at 34% 28%,rgba(255,255,255,.95),transparent 34%),
+ radial-gradient(circle at 68% 72%,rgba(214,164,92,.45),transparent 46%),
+ radial-gradient(rgba(176,124,58,.16) .8px,transparent 1.5px),
+ radial-gradient(circle at 42% 38%,#fff7e2,#f7e0b2 58%,#e9c68c 86%,#d9ab68);
+ background-size:auto,auto,15px 13px,auto;
+ box-shadow:0 12px 20px rgba(90,45,0,.32),inset 0 -12px 20px rgba(170,110,38,.30),inset 0 10px 18px rgba(255,255,255,.65),inset 0 0 0 2px rgba(190,135,62,.18)}
+#dough:before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;z-index:1;opacity:.8;
+ background:
+  radial-gradient(ellipse at 26% 30%,rgba(255,255,255,.55),transparent 26%),
+  radial-gradient(ellipse at 74% 66%,rgba(255,255,255,.55),transparent 24%),
+  radial-gradient(ellipse at 56% 18%,rgba(255,255,255,.5),transparent 18%),
+  radial-gradient(rgba(150,98,40,.13) .7px,transparent 1.3px);
+ background-size:auto,auto,auto,13px 11px}
+#dough:after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;z-index:3;
+ background:radial-gradient(circle at 36% 26%,rgba(255,255,255,.5),transparent 38%),radial-gradient(circle,transparent 58%,rgba(146,88,28,.28) 88%,rgba(110,62,18,.42))}
+#dough .spot{z-index:2;mix-blend-mode:multiply;filter:blur(.5px);background:radial-gradient(circle,#7c4416 0 18%,#a86424 38%,rgba(190,120,45,.55) 66%,transparent 78%)}
+#dough.cooking{background:
+ radial-gradient(circle at 34% 28%,rgba(255,246,220,.9),transparent 32%),
+ radial-gradient(rgba(150,90,32,.18) .8px,transparent 1.5px),
+ radial-gradient(circle at 44% 40%,#ffe9bd,#f0c67e 58%,#d99f52 86%,#b97a33);background-size:auto,10px 9px,auto}
+#dough.side2{background:
+ radial-gradient(circle at 36% 28%,rgba(255,240,205,.85),transparent 30%),
+ radial-gradient(rgba(122,68,20,.2) .8px,transparent 1.5px),
+ radial-gradient(circle at 44% 40%,#f7d79b,#e7b96d 56%,#c98a3d 86%,#9c6527);background-size:auto,9px 9px,auto}
+#dough.puffed{background:
+ radial-gradient(circle at 38% 24%,rgba(255,255,255,.95),transparent 36%),
+ radial-gradient(rgba(122,68,20,.18) .8px,transparent 1.5px),
+ radial-gradient(circle at 46% 38%,#ffe9bd,#efc078 54%,#d29445 84%,#a96f2d);background-size:auto,10px 9px,auto;
+ box-shadow:0 30px 38px rgba(90,45,0,.42),inset 0 -20px 30px rgba(150,88,26,.38),inset 0 18px 28px rgba(255,255,255,.75)}
+#dough.burnt{background:radial-gradient(circle at 38% 30%,#9a6a35,#5b3a17 62%,#241305)!important}
+#board{z-index:1}
+#flame{bottom:15.5%;z-index:0;filter:drop-shadow(0 0 14px rgba(255,130,20,.75))}
+#flame i{background:radial-gradient(ellipse at 50% 88%,#ffffff 0 12%,#9be7ff 24%,#2f7bff 52%,rgba(255,140,25,.9) 78%,transparent 92%);border-radius:50% 50% 46% 46%/78% 78% 22% 22%}
+.steam{width:16px;height:52px;background:linear-gradient(rgba(255,255,255,0),rgba(255,255,255,.95),rgba(255,255,255,0));filter:blur(6px);animation:steam2 1.35s ease-out infinite}
+@keyframes steam2{0%{transform:translate(0,14px) rotate(-4deg) scaleY(.7);opacity:0}35%{opacity:.95}100%{transform:translate(10px,-52px) rotate(7deg) scaleY(1.25);opacity:0}}
+.dust{position:absolute;width:7px;height:7px;border-radius:50%;background:rgba(255,255,255,.95);filter:blur(1px);pointer-events:none;z-index:6;animation:dust .65s ease-out forwards}
+@keyframes dust{to{transform:translate(var(--dx),var(--dy)) scale(2.4);opacity:0}}
+#resRoti{overflow:hidden;background:
+ radial-gradient(circle at 36% 26%,rgba(255,255,255,.9),transparent 34%),
+ radial-gradient(rgba(140,84,28,.18) .8px,transparent 1.5px),
+ radial-gradient(circle at 44% 40%,#ffe9bd,#f0c67e 58%,#d29445 88%,#a96f2d);background-size:auto,10px 9px,auto;
+ box-shadow:0 14px 24px rgba(90,45,0,.34),inset 0 -14px 22px rgba(150,88,26,.34),inset 0 12px 20px rgba(255,255,255,.65)}
+.meter .zone{background:rgba(46,196,113,.68)}
+button.ready{background:#2ec471;color:#fff;box-shadow:0 0 0 5px rgba(46,196,113,.35),3px 3px 0 #3a2410;transform:scale(1.03)}
+@media(prefers-reduced-motion:reduce){#flame i,.steam,.dust{animation:none}}
 </style></head><body>
 <div id="app">
 <header><div class="logo"></div><h1>Roti</h1><div class="pill" id="scorePill">Score 0</div></header>
@@ -60,7 +131,7 @@ button:disabled{opacity:.45}
 <div id="stage">
   <div id="hint"></div><div id="pop"></div>
   <div id="board"><div id="dough"></div>
-    <svg id="belan" viewBox="0 0 230 34"><rect x="38" y="4" width="154" height="26" rx="13" fill="#d99a45"/><rect x="0" y="11" width="44" height="12" rx="6" fill="#a96f35"/><rect x="186" y="11" width="44" height="12" rx="6" fill="#a96f35"/><rect x="52" y="9" width="120" height="6" rx="3" fill="#f2c879" opacity=".7"/></svg>
+    <svg id="belan" viewBox="0 0 230 34"><defs><linearGradient id="wood" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f0c078"/><stop offset=".45" stop-color="#c98d4e"/><stop offset="1" stop-color="#8a5526"/></linearGradient><linearGradient id="woodH" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b97a3d"/><stop offset="1" stop-color="#6f421c"/></linearGradient></defs><rect x="0" y="11" width="46" height="12" rx="6" fill="url(#woodH)"/><rect x="184" y="11" width="46" height="12" rx="6" fill="url(#woodH)"/><rect x="36" y="3" width="158" height="28" rx="14" fill="url(#wood)"/><path d="M46 11q36-5 72 0t66 1M44 18q42 5 78 0t64-1M50 25q34-4 68 0t60 0" fill="none" stroke="#8a5526" stroke-width="1.6" opacity=".55"/><path d="M52 8q58-4 118 0" fill="none" stroke="#ffe3ae" stroke-width="3" opacity=".65" stroke-linecap="round"/><ellipse cx="92" cy="17" rx="7" ry="3" fill="none" stroke="#7c4a1e" opacity=".5"/><ellipse cx="150" cy="20" rx="5" ry="2.4" fill="none" stroke="#7c4a1e" opacity=".45"/><circle cx="70" cy="14" r="2.4" fill="#fff" opacity=".55"/><circle cx="128" cy="23" r="2" fill="#fff" opacity=".45"/><circle cx="168" cy="13" r="1.8" fill="#fff" opacity=".5"/></svg>
     <div id="puffBall"></div>
   </div>
   <div id="flame"><i style="left:8px"></i><i style="left:48px;animation-delay:.08s"></i><i style="left:88px;animation-delay:.15s"></i><i style="left:128px;animation-delay:.05s"></i></div>
@@ -101,9 +172,9 @@ function meter(name,pct,val=""){ $("meterName").textContent=name;$("fill").style
 function pop(t){const p=$("pop");p.textContent=t;p.style.opacity=1;clearTimeout(p._t);p._t=setTimeout(()=>p.style.opacity=0,900)}
 function spots(n,op){const d=$("dough");d.querySelectorAll(".spot").forEach(s=>s.remove());for(let i=0;i<n;i++){const s=document.createElement("div");s.className="spot";const sz=8+Math.random()*16;s.style.cssText=`width:${sz}px;height:${sz}px;left:${12+Math.random()*72}%;top:${12+Math.random()*72}%;opacity:${op}`;d.appendChild(s)}}
 function reset(){cancelAnimationFrame(raf);knead=0;rollStrokes=[];roundness=flipScore=puffScore=0;flipCount=0;tapGaps=[];lastTap=0;
- const d=$("dough");d.style.cssText="";d.innerHTML="";$("board").classList.remove("tawa");$("belan").style.display="none";$("flame").style.display="none";$("zone").style.display="none";$("needle").style.display="none";$("result").style.display="none";setOrder()}
+ const d=$("dough");d.style.cssText="";d.className="";d.innerHTML="";$("action").classList.remove("ready");$("board").classList.remove("tawa");$("belan").style.display="none";$("flame").style.display="none";$("zone").style.display="none";$("needle").style.display="none";$("result").style.display="none";setOrder()}
 function start(){audio();reset();stage="knead";$("hint").textContent="Tap tap! Knead it";meter("Softness",0,"0 / 12");$("action").disabled=true;$("action").textContent="Kneading..."}
-$("dough").addEventListener("pointerdown",e=>{if(stage!=="knead")return;const now=performance.now();if(lastTap)tapGaps.push(now-lastTap);lastTap=now;knead++;tone(120+Math.random()*40,.09,"sine",.22,70);noise(.05,.03,900);
+$("dough").addEventListener("pointerdown",e=>{if(stage!=="knead")return;const now=performance.now();if(lastTap)tapGaps.push(now-lastTap);lastTap=now;knead++;dustBurst(5);tone(120+Math.random()*40,.09,"sine",.22,70);noise(.05,.03,900);
  const d=$("dough");d.animate([{transform:"scale(1.18,.78)"},{transform:"scale(1,1)"}],{duration:180});
  const s=104+knead*1.4;d.style.width=s+"px";d.style.height=(s*.9)+"px";
  if(knead>=12){stage="roll";$("hint").textContent="Drag to roll it round";$("belan").style.display="block";meter("Roundness",0,"roll!");pop("Soft dough. Belan time!");tone(520,.12,"triangle",.14,760)}
@@ -114,7 +185,7 @@ stageEl.addEventListener("pointerdown",e=>{if(stage==="roll"){dragging=true;last
 stageEl.addEventListener("pointermove",e=>{if(stage!=="roll"||!dragging)return;const dx=e.clientX-lastX,dy=e.clientY-lastY,dist=Math.hypot(dx,dy);if(dist<4)return;
  const ang=Math.atan2(dy,dx);strokeDist+=dist;lastX=e.clientX;lastY=e.clientY;
  const b=$("belan");b.style.transform=`translate(-50%,-50%) rotate(${ang*180/Math.PI}deg)`;
- if(strokeDist>55){strokeDist=0;rollStrokes.push(ang);noise(.14,.035,1400);tone(300+Math.random()*120,.07,"triangle",.05);
+ if(strokeDist>55){strokeDist=0;rollStrokes.push(ang);dustBurst(4);noise(.14,.035,1400);tone(300+Math.random()*120,.07,"triangle",.05);
   const n=rollStrokes.length,size=Math.min(250,128+n*13),d=$("dough");
   const dirs=new Set(rollStrokes.map(a=>Math.round(((a+Math.PI)/(Math.PI/4)))%8)).size;
   roundness=Math.min(100,Math.round(38+dirs*8+n*2.2));
@@ -125,22 +196,27 @@ stageEl.addEventListener("pointermove",e=>{if(stage!=="roll"||!dragging)return;c
   if(n>=9){stage="tawa";dragging=false;$("belan").style.display="none";toTawa()}}});
 addEventListener("pointerup",()=>dragging=false);
 function needleLoop(){if(stage!=="flip"&&stage!=="puff")return;needlePos+=needleDir*needleSpeed;if(needlePos>=100){needlePos=100;needleDir=-1}if(needlePos<=0){needlePos=0;needleDir=1}
- $("needle").style.left=`calc(${needlePos}% - 3px)`;$("fill").style.width=needlePos+"%";raf=requestAnimationFrame(needleLoop)}
-function timingSetup(label,btn,speed){$("zone").style.display="block";$("zone").style.left="62%";$("zone").style.width="20%";$("needle").style.display="block";needlePos=0;needleDir=1;needleSpeed=speed;meter(label,0,"green zone!");const a=$("action");a.disabled=false;a.textContent=btn;cancelAnimationFrame(raf);needleLoop()}
-function toTawa(){$("board").classList.add("tawa");$("flame").style.display="block";$("hint").textContent="Tawa garam hai...";spots(7,.35);noise(1.2,.05,4200);stage="flip";flipCount=0;
- setTimeout(()=>{if(stage==="flip")timingSetup("Flip timing","FLIP!",1.55)},650)}
+ $("needle").style.left=`calc(${needlePos}% - 3px)`;$("fill").style.width=needlePos+"%";
+ const inZone=needlePos>=50&&needlePos<=90,a=$("action");
+ if(inZone!==a.classList.contains("ready")){a.classList.toggle("ready",inZone);$("meterVal").textContent=inZone?"NOW! Tap!":"wait for green..."}
+ raf=requestAnimationFrame(needleLoop)}
+function forgivingScore(pos){const dist=Math.abs(pos-70);if(dist<=20)return Math.round(100-dist*.55);return Math.max(40,Math.round(89-(dist-20)*1.5))}
+function timingSetup(label,btn,speed){$("zone").style.display="block";$("zone").style.left="50%";$("zone").style.width="40%";$("needle").style.display="block";needlePos=0;needleDir=1;needleSpeed=speed;meter(label,0,"wait for green...");const a=$("action");a.disabled=false;a.textContent=btn;cancelAnimationFrame(raf);needleLoop()}
+function toTawa(){$("board").classList.add("tawa");$("dough").classList.add("cooking");$("flame").style.display="block";$("hint").textContent="Tawa garam hai...";spots(9,.7);noise(1.2,.05,4200);stage="flip";flipCount=0;
+ setTimeout(()=>{if(stage==="flip")timingSetup("Flip timing","FLIP!",0.9)},650)}
+function dustBurst(n=7){const r=stageEl.getBoundingClientRect();for(let i=0;i<n;i++){const d=document.createElement("div");d.className="dust";d.style.left=(44+Math.random()*12)+"%";d.style.top=(44+Math.random()*10)+"%";d.style.setProperty("--dx",(Math.random()*130-65)+"px");d.style.setProperty("--dy",(-20-Math.random()*70)+"px");stageEl.appendChild(d);setTimeout(()=>d.remove(),700)}}
 function steam(){for(let i=0;i<5;i++){const s=document.createElement("div");s.className="steam";s.style.left=(38+i*7)+"%";s.style.top="34%";s.style.animationDelay=(i*.14)+"s";stageEl.appendChild(s);setTimeout(()=>s.remove(),1600)}}
-$("action").addEventListener("click",()=>{audio();
+$("action").addEventListener("click",()=>{audio();$("action").classList.remove("ready");
  if(stage==="idle"){start();return}
- if(stage==="flip"){const dist=Math.abs(needlePos-72);const sc=Math.max(0,Math.round(100-dist*2.1));flipScore=flipCount===0?sc:Math.round((flipScore+sc)/2);flipCount++;
-  const d=$("dough");d.classList.remove("flipAnim");void d.offsetWidth;d.classList.add("flipAnim");noise(.5,.07,4200);tone(240,.15,"triangle",.1,420);steam();
-  if(needlePos>93){pop("Arre! Jal gaya!");d.style.background="radial-gradient(circle at 38% 32%,#8a5a2b,#5b3a17 65%,#2e1c0a)";spots(12,.8)}
-  else if(needlePos<45)pop("Kachcha hai bhai!");else pop("Perfect flip!");
-  if(flipCount<2){stage="flipWait";$("action").disabled=true;setTimeout(()=>{stage="flip";spots(10,.55);timingSetup("Flip again","FLIP AGAIN!",1.85)},800)}
-  else{stage="puffWait";$("action").disabled=true;$("hint").textContent="Ab phulka phulao!";setTimeout(()=>{stage="puff";timingSetup("Puff power","PUFF IT!",2.15)},800)}
+ if(stage==="flip"){const sc=forgivingScore(needlePos);flipScore=flipCount===0?sc:Math.round((flipScore+sc)/2);flipCount++;
+  const d=$("dough");d.classList.remove("flipAnim");void d.offsetWidth;d.classList.add("flipAnim","side2");noise(.5,.07,4200);tone(240,.15,"triangle",.1,420);steam();
+  if(needlePos>96){pop("Arre! Jal gaya!");d.classList.add("burnt");spots(12,.85)}
+  else if(needlePos<34)pop("Kachcha hai bhai!");else pop("Perfect flip!");
+  if(flipCount<2){stage="flipWait";$("action").disabled=true;setTimeout(()=>{stage="flip";spots(12,.85);timingSetup("Flip again","FLIP AGAIN!",1.05)},800)}
+  else{stage="puffWait";$("action").disabled=true;$("hint").textContent="Ab phulka phulao!";setTimeout(()=>{stage="puff";timingSetup("Puff power","PUFF IT!",1.2)},800)}
   return}
- if(stage==="puff"){const dist=Math.abs(needlePos-72);puffScore=Math.max(0,Math.round(100-dist*2.2));stage="done";cancelAnimationFrame(raf);
-  const d=$("dough"),big=puffScore>55;d.animate([{transform:"scale(1)"},{transform:`scale(${big?1.28:1.06})`},{transform:"scale(1.12)"}],{duration:650,easing:"ease-out"});
+ if(stage==="puff"){puffScore=forgivingScore(needlePos);stage="done";cancelAnimationFrame(raf);
+  const d=$("dough"),big=puffScore>55;d.classList.add("puffed");d.animate([{transform:"scale(1)"},{transform:`scale(${big?1.28:1.06})`},{transform:"scale(1.12)"}],{duration:650,easing:"ease-out"});
   d.style.boxShadow="0 26px 34px rgba(90,45,0,.4),inset 0 -14px 22px rgba(180,120,40,.35)";noise(.45,.09,2600);tone(420,.25,"sine",.16,880);steam();
   setTimeout(showResult,750)}});
 function showResult(){const tot=Math.round(roundness*.35+flipScore*.35+puffScore*.3);total+=tot;streak=tot>=75?streak+1:0;$("scorePill").textContent="Score "+total;
@@ -154,7 +230,7 @@ function showResult(){const tot=Math.round(roundness*.35+flipScore*.35+puffScore
  $("resTitle").textContent=title;$("resLine").textContent=line;
  $("sRound").textContent=roundness+" / 100";$("sFlip").textContent=flipScore+" / 100";$("sPuff").textContent=puffScore+" / 100";$("sTotal").textContent=tot+(streak>1?"  ·  streak x"+streak:"");
  const r=$("resRoti");r.innerHTML="";r.style.borderRadius=roundness>80?"50%":"42% 58% 55% 45%/55% 45% 58% 42%";
- r.style.background=flipScore<25?"radial-gradient(circle at 38% 32%,#8a5a2b,#5b3a17 65%,#2e1c0a)":"radial-gradient(circle at 38% 32%,#ffe9bd,#f2c879 65%,#d99a45)";
+ if(flipScore<25)r.style.background="radial-gradient(circle at 38% 30%,#9a6a35,#5b3a17 62%,#241305)";else r.style.background="";
  for(let i=0;i<8;i++){const s=document.createElement("div");s.style.cssText=`position:absolute;border-radius:50%;background:#c98a3d;opacity:.65;width:${8+Math.random()*14}px;height:${8+Math.random()*14}px;left:${14+Math.random()*68}%;top:${14+Math.random()*68}%`;r.appendChild(s)}
  $("result").style.display="flex";
  if(tot>=75)[523,659,784,1046].forEach((f,i)=>setTimeout(()=>tone(f,.18,"triangle",.14),i*110));else tone(220,.3,"sawtooth",.06,140)}
